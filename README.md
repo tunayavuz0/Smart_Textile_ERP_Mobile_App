@@ -1,2 +1,5 @@
-# Smart_Textile_ERP_Mobile_App
-AI-powered mobile ERP and finance analysis app for textile businesses, combining inventory management, wholesale offers, profitability tracking, scenario simulation, and operational decision support.
+This project is an AI-powered mobile ERP and finance analysis application designed for textile wholesalers, clothing manufacturers, and small-to-medium-sized textile businesses. The application helps businesses manage textile products, track inventory, monitor operational expenses, handle wholesale offers, analyze profitability, and simulate different business scenarios before making operational decisions.
+
+The system focuses on textile-specific workflows such as product management, warehouse stock tracking, logistics costs, packaging expenses, advertising costs, marketplace commissions, and bulk purchase offers. It also includes AI-supported decision-making features that provide recommendations for pricing optimization, stock prediction, profitability analysis, logistics optimization, and operational efficiency.
+
+The main goal of the application is to provide a lightweight and user-friendly ERP solution that helps textile businesses understand their real profitability, reduce operational costs, and make better data-driven business decisions.
